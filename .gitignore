@@ -1,0 +1,11 @@
+# Environment files
+.env
+*.env
+
+# Python
+backend/venv/
+__pycache__/
+
+# Next.js
+frontend/node_modules/
+frontend/.next/
